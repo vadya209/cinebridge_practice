@@ -1,0 +1,18 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://cinebridge-dev.hfc.plus",
+      "localStorage": [
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjAxOWMyZDU0LTU5OTgtNzVjNC1iODlhLTA0ODk5Y2IyYzQ5ZiIsImVtYWlsIjoicGFiYnUuY3BkZXZAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsInN0YXR1cyI6ImFjdGl2ZSIsImFjdGl2ZV9jdXN0b21lcl9pZCI6bnVsbCwiaWF0IjoxNzc5NjM4MzQzLCJleHAiOjE3Nzk2NDkxNDN9.MGMTN2-UgvEQe19SNtA_gBmCAgYNRM8g8a-3yxfMzuI"
+        },
+        {
+          "name": "user",
+          "value": "{\"id\":\"019c2d54-5998-75c4-b89a-04899cb2c49f\",\"email\":\"pabbu.cpdev@gmail.com\",\"first_name\":\"Pabbu\",\"last_name\":\"cp\",\"company_name\":\"NSIT\",\"customer_type\":\"Cinebridge\",\"customer_id\":null,\"status\":\"active\",\"email_verified\":true,\"role_names\":[{\"id\":\"20f94428-9f84-4a7d-86ac-754af86ed5cd\",\"name\":\"Cinebridge Admin\"}],\"customers\":[],\"permissions\":[\"home:view\",\"about:view\",\"catalogue:view\",\"details:view\",\"profile:view\",\"requests:view\",\"bookings:view\",\"theatres:view\",\"studios:view\",\"titles:view\",\"services:view\",\"requests:index\",\"requests:detail\",\"requests:approve:write\",\"requests:reject:write\",\"requests:search_hfc\",\"bookings:index\",\"bookings:detail\",\"bookings:cancel:write\",\"bookings:edit_print:write\",\"bookings:edit_play_date:write\",\"license_contract:tab\",\"license_contract:create:write\",\"license_contract:sign:write\",\"shipment_tracking:tab\",\"box_office:tab\",\"box_office:view\",\"box_office:download\",\"invoice:tab\",\"invoice:create:write\",\"invoice:view\",\"license_contract:edit\",\"license_contract:edit:write\",\"box_office:review\",\"box_office:review:write\",\"invoice:edit\",\"invoice:edit:write\",\"invoice:delete:delete\",\"notes:tab\",\"notes:create:write\",\"notes:edit:write\",\"notes:view\",\"notes:delete:delete\",\"studios_mgmt:index\",\"studios_mgmt:create:write\",\"studios_mgmt:contract_create:write\",\"studios_mgmt:contract_edit:write\",\"studios_mgmt:contract_delete:delete\",\"studios_mgmt:people_edit:write\",\"studios_mgmt:people_delete:delete\",\"theatres_mgmt:index\",\"theatres_mgmt:create:write\",\"theatres_mgmt:requests_new\",\"theatres_mgmt:bookings_active\",\"theatres_mgmt:people_edit:write\",\"theatres_mgmt:people_delete:delete\",\"studio:list\",\"studio:list:write\",\"studio:list:delete\",\"studios_mgmt:people_create\",\"studios_mgmt:people_create:write\",\"cinebridge_mgmt: booking_details_tab\",\"studios_mgmt:booking_detail_tab\",\"theater_mgmt:license_contract:add\",\"theater_mgmt:details_add\",\"invoice:add\",\"bookings:edit_print#\",\"license_contract:delete\",\"license_contract:delete:delete\",\"studios_mgmt:edit\",\"studios_mgmt:edit:write\",\"studios_mgmt:delete\",\"studios_mgmt:delete:delete\",\"theatres_mgmt:edit\",\"theatres_mgmt:edit:write\",\"theatres_mgmt:delete\",\"theatres_mgmt:delete:delete\",\"invoice:mark_as_paid\",\"studios_mgmt:license\",\"studios_mgmt:contract_edit_delete\",\"title:option_hide\",\"requests:cancel_request\",\"report:hide\",\"titles_mgmt:new\"],\"roleName\":\"Cinebridge Admin\",\"roleMasterName\":\"Cinebridge\"}"
+        }
+      ]
+    }
+  ]
+}

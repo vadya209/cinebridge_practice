@@ -1,0 +1,24 @@
+{
+  "invite": {
+    "firstName": "Vadya",
+    "lastName": "N",
+    "email": "vadyabbb@mailinator.com",
+    "customerType": "Cinebridge",
+    "companyName": "XZC"
+  },
+  "edit": {
+    "firstName": "Vadyaa"
+  },
+  "search": {
+    "query": "vadya"
+  },
+  "status": [
+    { "current": "Status:Active",     "select": "All Status", "expected": "Status:All Status" },
+    { "current": "Status:All Status", "select": "Active",     "expected": "Status:Active"     },
+    { "current": "Status:Active",     "select": "Inactive",   "expected": "Status:Inactive"   },
+    { "current": "Status:Inactive",   "select": "Pending",    "expected": "Status:Pending"    },
+    { "current": "Status:Pending",    "select": "Rejected",   "expected": "Status:Rejected"   },
+    { "current": "Status:Rejected",   "select": "All Status", "expected": "Status:All Status" }
+  ],
+  "perPage": ["10", "5", "20", "50", "80", "10"]
+}
